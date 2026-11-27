@@ -1,0 +1,7 @@
+services:
+  voxflow-ai:
+    build: .
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_GEMINI_API_KEY=${VITE_GEMINI_API_KEY:-}
